@@ -1,1 +1,1 @@
-Welcome to the Guacamolib wiki!
+https://github.com/kwx4957/Guacamolib/wiki/Entity%EC%9D%98-%ED%95%84%EB%93%9C-%ED%83%80%EC%9E%85%EC%9D%80-Wrapper-or-%EC%9B%90%EC%8B%9C-%ED%83%80%EC%9E%85
